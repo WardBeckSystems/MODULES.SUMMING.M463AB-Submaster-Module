@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M463AB/M463AB.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463AB-Submaster-Module/PINOUTS/M463AB.rto144.json",
   "Modules/SUMMING/M463AC/PINOUTS/1986 - M463AC - 463-04-009 - CONNECTOR REAR VIEW.jpg"
  ],
  "pins": [
@@ -200,6 +200,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M463AB.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463AB-Submaster-Module/PINOUTS/M463AB.pins.json"
  }
 }
