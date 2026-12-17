@@ -16,6 +16,8 @@ Ward-Beck Systems M463AB, 1986|19. Wiki page: [M463AB on WBSps.ca](https://wardb
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1986 - M463AB - P003 1-1.jpg](MANUALS/1986%20-%20M463AB%20-%20P003%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
